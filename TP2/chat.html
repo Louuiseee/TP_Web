@@ -1,0 +1,63 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marko+One&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<meta charset="utf-8"> 
+<title> Chat </title> 
+</head> 
+<body> 
+    <h1>Chat en ligne</h1>
+    <nav>
+        <ul>
+            <a href="https://isen-nantes.fr" target="_blank"><img class="logo" src="images/isen-logo.jpg" alt="logo isen"></a>
+            <li><a href="accueil.html">Accueil</a></li>
+            <li class="active"><a href="authentification.html">Chat</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h3>Chat</h3>
+        <form action="authentification.html">
+            <label for="canaux">Canaux :</label> 
+            <select name="canaux" id="canaux">
+                <option value="" selected disabled>Choisissez un canal</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+            </select>
+
+            </select>
+            <label for="refresh">Rafraichissement :</label>
+            <input type="text" name = "refresh" placeholder="Entrez le délai de Rafraichissement" id = "fn">
+            secondes
+            <br>
+            <br>
+            <textarea name="chat" rows="10" cols="100" readonly></textarea>
+            <br>
+            <br>
+            <label for="message">Message :</label>
+            <input type="text" name = "message" placeholder="Entrez votre message" id = "fn" required>
+            <br>
+            <br>
+            <input type="submit" value="Se déconnecter">
+            <input type="reset" value="Envoyer">
+
+
+        </form>
+    </section>
+
+    <footer>
+        All content copyright
+        &copy; 
+        A3
+        <br>
+        <a href="https://www.isen.fr/" target="_blank">Lien vers la page du Programmeur</a>
+
+    </footer>
+    
+</body> 
+</html> 
+

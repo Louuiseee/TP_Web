@@ -1,0 +1,47 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marko+One&display=swap" rel="stylesheet"> 
+<link href="css/style.css" rel="stylesheet">
+<meta charset="utf-8"> 
+<title> Authentification </title> 
+</head> 
+<body> 
+    <h1>Chat en ligne</h1>
+    <nav>
+        <ul>
+            <a href="https://isen-nantes.fr" target="_blank"><img class="logo" src="images/isen-logo.jpg" alt="logo isen"></a>
+            <li><a href="accueil.html">Accueil</a></li>
+            <li class="active"><a href="chat.html">Chat</a></li>
+        </ul>
+    </nav>
+    <section>
+        <h3>Authentification</h3>
+        <form action="chat.html" method="get">
+            <label for="fn">Login :</label>
+            <input type="text" name = "fname" placeholder="Entrez votre login" id = "fn" required><br><br>
+
+            <label for="ln">Mot de passe :</label>
+            <input type="password" name = "Iname" placeholder="Entrez votre mot de passe" id="ln" required><br><br>
+
+            <input type="submit" value="Se connecter">
+            <input type="reset" value="Effacer">
+            <input type="checkbox" id="stay" name="stay_connected" value="1">
+            <label for="stay">Rester connecté</label>
+
+        </form>
+
+    </section>
+    <footer>
+        All content copyright
+        &copy; 
+        A3
+        <br>
+        <a href="https://www.isen.fr/" target="_blank">Lien vers la page du Programmeur</a>
+
+    </footer>
+    
+</body> 
+</html> 
